@@ -1,0 +1,17 @@
+# Core agent framework (provides langchain.agents.create_agent)
+langchain>=1.7,<2.0
+
+# Google Gemini integration (provides ChatGoogleGenerativeAI)
+langchain-google-genai>=4.6,<5.0
+
+# Tavily web search tool integration (provides TavilySearch)
+langchain-tavily>=0.2,<1.0
+
+# Loads environment variables from a local .env file
+python-dotenv>=1.2,<2.0
+
+# Streamlit web interface
+streamlit>=1.69,<2.0
+
+# PDF text extraction (PyMuPDF — imported as pymupdf)
+pymupdf>=2.0,<3.0
