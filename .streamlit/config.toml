@@ -1,0 +1,58 @@
+[theme]
+# Locked midnight-navy dark theme with electric blue & subtle violet accents.
+base = "dark"
+primaryColor = "#3B82F6"
+backgroundColor = "#060B18"
+secondaryBackgroundColor = "#0D1528"
+textColor = "#E6ECF8"
+linkColor = "#7CB2FF"
+borderColor = "#1E2D4D"
+codeBackgroundColor = "#0A1122"
+codeTextColor = "#C7D8FF"
+
+# Accent & semantic palette
+blueColor = "#3B82F6"
+violetColor = "#8B5CF6"
+greenColor = "#22C55E"
+orangeColor = "#F59E0B"
+redColor = "#EF4444"
+grayColor = "#64748B"
+
+# Modern typography (Google Fonts)
+font = "'Inter':https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+
+baseFontSize = 15
+baseFontWeight = 400
+headingFontSizes = ["34px", "26px", "20px", "16px", "14px", "12px"]
+headingFontWeights = [700, 700, 600, 600, 600, 500]
+metricValueFontSize = "1.9rem"
+metricValueFontWeight = 700
+linkUnderline = false
+
+baseRadius = "12px"
+buttonRadius = "10px"
+showWidgetBorder = true
+showSidebarBorder = true
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+
+[theme.sidebar]
+backgroundColor = "#050914"
+secondaryBackgroundColor = "#0E172E"
+textColor = "#E6ECF8"
+linkColor = "#A78BFA"
+borderColor = "#1B2844"
+codeBackgroundColor = "#0B1326"
+codeTextColor = "#C7D8FF"
+primaryColor = "#3B82F6"
+paddingTop = "1rem"
+paddingBottom = "1.5rem"
+
+[server]
+# Limit PDF resume uploads to 10 MB for safe deployment on Streamlit Cloud.
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false
